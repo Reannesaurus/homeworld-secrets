@@ -1,2 +1,5 @@
 # homeworld-secrets
->what is this
+| Language | Level |
+|----------|-------|
+| Lua | ⭐⭐⭐⭐ |
+| Python | ⭐⭐⭐ |
