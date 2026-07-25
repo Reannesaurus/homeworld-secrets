@@ -4,7 +4,7 @@
 ## About (?) (｡◕‿◕｡)
 #### 
 A collection of my learning notes ^w^ 
-feel free to read anytime (no ones gonna read it anyways)
+feel free to read anytime *(no ones gonna read it anyways)*
 
 ### Programming language
 ####
