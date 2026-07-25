@@ -1,5 +1,4 @@
 # homeworld-secrets
-| Language | Level |
-|----------|-------|
-| Lua | ⭐⭐⭐⭐ |
-| Python | ⭐⭐⭐ |
+
+## About (?) (｡◕‿◕｡)
+### A collection of my learning notes ^w^ 
